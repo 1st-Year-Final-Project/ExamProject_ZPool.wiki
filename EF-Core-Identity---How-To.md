@@ -28,9 +28,8 @@ To get the currently logged in user:
 
        AppUser user = await _userManager.GetUserAsync(User);
 
-To get the only the Id of the currently logged in AppUser:
-
-      int id = await _userManager.GetUserId(User)
+      //To get the Id of the currently logged in AppUser:
+      int id = user.id;
 
 To get another than the current user:
 
